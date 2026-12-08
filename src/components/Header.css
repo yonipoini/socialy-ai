@@ -42,8 +42,20 @@
     transition: color 0.2s ease;
 }
 
-.nav-link:hover {
-    color: var(--text-primary);
+.nav-link:hover,
+.nav-link:focus-visible {
+    color: #ffc43b;
+}
+
+.header .btn-primary {
+    background: #ffc43b;
+    color: #050505;
+    box-shadow: 0 4px 14px rgb(255 196 59 / 20%);
+}
+
+.header .btn-primary:hover {
+    background: #ffd775;
+    box-shadow: 0 6px 20px rgb(255 196 59 / 32%);
 }
 
 .btn-sm {

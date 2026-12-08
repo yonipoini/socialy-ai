@@ -8,7 +8,7 @@ const Footer = () => {
             <div className="container footer-content">
                 <div className="footer-brand">
                     <Link to="/" className="logo mb-4" style={{ display: 'inline-block' }}>
-                        <img src="https://socialyai.com/wp-content/uploads/2024/03/socialymainone.png" alt="Socialy AI" style={{ height: '50px', width: 'auto' }} />
+                        <img src="/logo-white.png" alt="Socialy AI" width="144" height="50" decoding="async" />
                     </Link>
                     <p className="footer-desc">
                         Empower your business with engaging content, AI, and Automation.
