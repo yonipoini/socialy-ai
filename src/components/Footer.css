@@ -15,7 +15,7 @@
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    background: linear-gradient(90deg, transparent, rgba(255, 196, 59, 0.35), transparent);
     z-index: 1;
 }
 
@@ -55,8 +55,9 @@
     font-size: 0.95rem;
 }
 
-.link-group a:hover {
-    color: var(--accent-primary);
+.link-group a:hover,
+.link-group a:focus-visible {
+    color: #ffc43b;
 }
 
 .footer-bottom {
